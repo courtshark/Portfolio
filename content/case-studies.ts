@@ -1097,6 +1097,175 @@ HAVING COUNT(*) >= MAX(req.total_required);`,
   },
 
   /* ------------------------------------------------------------------ */
+  /* Girl Math                                                           */
+  /* ------------------------------------------------------------------ */
+  {
+    slug: "girl-math",
+    subtitle:
+      "A solo-built budgeting app that turns a year of messy bank statements into one honest number: what's actually yours to spend this month.",
+    sections: [
+      {
+        id: "executive-summary",
+        title: "Executive Summary",
+        blocks: [
+          {
+            type: "p",
+            text: "Girl Math answers one question: how much can I actually spend this month, after everything my money already has to do? I built it for myself first, then for friends who kept asking the same thing. It reads a year of bank and card statements at once, reconciles them into real calendar months, and reports the number most budgeting apps never show: what's genuinely free to spend. It's live at girlmathing.com, with a public demo at girlmathing.com/demo.",
+          },
+          {
+            type: "stats",
+            items: [
+              { value: "226", label: "automated tests" },
+              { value: "~22k", label: "lines of TypeScript" },
+              { value: "5", label: "bank statement formats read" },
+              { value: "0", label: "servers (data stays in the browser)" },
+            ],
+          },
+          {
+            type: "callout",
+            tone: "note",
+            title: "Private by design, with a public demo",
+            text: "Each visitor's data lives only in their own browser: no accounts, no servers, no database. The demo at girlmathing.com/demo loads a fresh sample month with no sign-up and nothing to connect.",
+          },
+        ],
+      },
+      {
+        id: "the-problem",
+        title: "The Problem",
+        blocks: [
+          {
+            type: "p",
+            text: "Most budgeting apps are good at telling you what you spent and bad at telling you what's left, and the 'what's left' is where real life hides. Card statement cycles don't line up with calendar months. You front money for a group dinner and it looks like your spending until the Venmo lands. Some bills arrive only twice a year, like property tax, so a quiet month lies to you. Savings and investing targets quietly claim part of the balance too. Add it all up and the number in your banking app is almost never the number you can actually spend.",
+          },
+        ],
+      },
+      {
+        id: "how-the-number-works",
+        title: "How the Number Works",
+        blocks: [
+          {
+            type: "p",
+            text: "The core calculation is simple to state and careful to compute. Actually available = income (received plus expected paychecks), minus my share of spending, minus money fronted for friends that hasn't been repaid, minus bills set aside, minus saving, minus investing.",
+          },
+          {
+            type: "p",
+            text: "Two rules keep it honest. A purchase counts in the calendar month it was made, not when the statement happens to post. And a friend's payback belongs to the month of the original purchase, so a repayment that lands today never inflates today's spending money.",
+          },
+        ],
+      },
+      {
+        id: "architecture",
+        title: "Architecture",
+        blocks: [
+          {
+            type: "p",
+            text: "Everything lives in one versioned store in the browser. Imported transactions are never rewritten; my categories, splits, and edits are stored alongside them, so re-importing statements and undoing changes are both safe. All of the money math lives in one pure engine layer that works in whole cents, and the screens never do arithmetic themselves. They ask the engine and display the answer. It's built with React 19, TypeScript, and Vite, hosted on Vercel, and deploys automatically from GitHub.",
+          },
+        ],
+      },
+      {
+        id: "data-import",
+        title: "Data Import & Reconciliation",
+        blocks: [
+          {
+            type: "p",
+            text: "The import is built for how statements actually arrive: all at once, in a pile. Drop a year of PDFs and CSVs in together and it sorts them out.",
+          },
+          {
+            type: "list",
+            items: [
+              "Detects the bank, account, and card automatically across Chase, Capital One, Bank of America, SchoolsFirst, and Rocket Money exports.",
+              "Merges overlapping statements and skips duplicates, without losing two identical same-day charges that are genuinely separate.",
+              "Reads live bank data through SimpleFIN, called straight from the browser as a read-only sync.",
+              "Matches Amazon order history to charges, so a single Amazon total can show the items behind it and split by category.",
+              "Recognizes card payments and transfers between my own accounts, so they aren't double-counted as spending.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "features",
+        title: "Features",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "Month view with a daily allowance and a running total of what's left.",
+              "Paybacks ledger that matches what friends owe against incoming Venmo and Zelle deposits.",
+              "Split a bill from a receipt photo, with on-device OCR splitting tax, tip, and fees by what each person actually ordered.",
+              "Goals, including Roth IRA tracking by tax year.",
+              "Spending insights: 3-, 6-, and 12-month averages, subscription detection, and cut-back ideas.",
+              "A 'Can I afford this?' simulation with a cash-until-payday check.",
+              "Debts and loans with a payoff simulation.",
+              "Four themes.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "privacy-security",
+        title: "Privacy & Security",
+        blocks: [
+          {
+            type: "p",
+            text: "Privacy isn't a setting in Girl Math; it's the architecture. There is no backend to leak.",
+          },
+          {
+            type: "list",
+            items: [
+              "Statement PDFs and receipt photos are read on the device and never uploaded.",
+              "A strict Content Security Policy locks down what the page can load and run.",
+              "Backups are files the user keeps, with optional automatic backup to a folder they choose.",
+              "Bank-sync credentials stay in the browser and are kept out of backups.",
+              "When a code-execution advisory was published for pdf.js (the library that reads PDFs), I patched it promptly.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "ai-in-the-loop",
+        title: "AI in the Loop",
+        blocks: [
+          {
+            type: "p",
+            text: "I built Girl Math with Claude Code as a pair programmer, and I owned the product. The question it answers, how my money actually moves, and every money rule are mine: paybacks belong to the purchase month, maxing out my Roth IRA every year is non-negotiable, transfers aren't spending. Claude Code wrote and tested code alongside me, and every change to the money math started with a failing test. Two independent AI code reviews ran over the result, with every finding fixed in small, tested batches.",
+          },
+        ],
+      },
+      {
+        id: "limitations",
+        title: "Limitations & Responsible Framing",
+        blocks: [
+          {
+            type: "callout",
+            tone: "limitation",
+            title: "What this is and isn't",
+            text: "Data lives in one browser, so backups matter, and automatic folder backup is Chrome-only for now. A few bank formats were built from synthetic sample files modeled on each bank's layout rather than from my own statements. And it's a budgeting tool for my own decisions, not financial advice.",
+          },
+        ],
+      },
+      {
+        id: "skills",
+        title: "Skills Demonstrated",
+        blocks: [
+          {
+            type: "list",
+            items: [
+              "React, TypeScript, and Vite for a fully client-side application",
+              "Financial-data modeling and reconciliation in whole cents, isolated in a pure engine layer",
+              "PDF and CSV parsing with multi-bank format detection and duplicate handling",
+              "On-device OCR for receipt splitting",
+              "Privacy engineering: no backend, strict CSP, user-held backups",
+              "Test-driven development (226 automated tests) with AI pair programming and independent code review",
+              "Product design: defining the one question and the rules that make the answer honest",
+            ],
+          },
+        ],
+      },
+    ],
+  },
+
+  /* ------------------------------------------------------------------ */
   /* Customer Success Technology Operations                              */
   /* ------------------------------------------------------------------ */
   {

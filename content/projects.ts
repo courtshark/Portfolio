@@ -202,6 +202,39 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "girl-math",
+    title: "Girl Math",
+    tagline:
+      "A private budgeting app that answers one question: how much can I actually spend this month, after everything my money already has to do?",
+    summary:
+      "A personal finance app I designed and built with Claude Code. It reads a year of bank and card statements at once, reconciles them into calendar months, and works out what's truly left after bills, savings, investing and money friends still owe. Everything runs in the browser: no accounts, no servers, no database.",
+    context: "Personal project · personal finance app",
+    period: "2026 – present",
+    liveUrl: "https://girlmathing.com",
+    liveLabel: "Visit Girl Math",
+    demoUrl: "https://girlmathing.com/demo",
+    demoLabel: "Try the Demo",
+    categories: ["Data Products", "Analytics", "Integration", "Automation"],
+    roles: ["Analytics Engineer", "Data Analyst", "Business Analyst", "Integration Analyst"],
+    skills: [
+      "React & TypeScript",
+      "Data modeling",
+      "Financial data reconciliation",
+      "PDF & CSV parsing",
+      "On-device OCR",
+      "Privacy engineering",
+      "Test-driven development",
+      "Product design",
+      "AI-assisted development",
+    ],
+    metrics: [
+      { value: "226", label: "automated tests" },
+      { value: "~22k", label: "lines of TypeScript" },
+      { value: "5", label: "bank statement formats read" },
+      { value: "0", label: "servers: data stays in the browser" },
+    ],
+  },
+  {
     slug: "dod-ta-xml-pipeline",
     title: "DoD Tuition Assistance XML Pipeline",
     tagline:
