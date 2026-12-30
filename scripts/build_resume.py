@@ -32,12 +32,12 @@ styles = {
 HEADLINE = "I turn messy data and manual processes into useful systems."
 SUMMARY = (
     "Data and QA professional with over a decade of experience across higher education, healthcare technology, "
-    "customer success operations, clinical research, and public safety data. I build and validate analytics, "
+    "customer success operations, clinical research, public safety data, and animal health technology. I build and validate analytics, "
     "automations, data products, and decision-support tools that bridge technical systems and business needs."
 )
 
 EXPERIENCE = [
-    ("Oracle APEX & SQL QA Tester", "Antech Diagnostics", "August 2026 – present", [
+    ("Oracle APEX & SQL QA Tester", "Antech Diagnostics, a veterinary diagnostics company", "August 2026 – present", [
         "Perform end-to-end functional, regression, and user-acceptance testing for Oracle APEX web applications supporting contracts, pricing, sales, accounting, and customer programs.",
         "Write SQL queries to build test scenarios, locate the right accounts and contracts, and validate application data across different workflow states.",
         "Validate complex contract workflows (new agreements, renewals, amendments, approvals, signatures, activations, incentives, rebates, pricing changes, and eligibility) across U.S. and Canadian markets.",

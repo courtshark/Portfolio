@@ -9,7 +9,7 @@ import { site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Courtney Youngberg, Senior Research Analyst. Ten years of experience across higher education analytics, healthcare technology, customer success operations, clinical research, and public safety data.",
+    "Courtney Youngberg's resume: data, automation, and analytics. Ten years of experience across higher education analytics, healthcare technology, customer success operations, clinical research, public safety data, and animal health technology.",
 };
 
 const RESUME_PDF_AVAILABLE = true;
@@ -23,7 +23,7 @@ export default function ResumePage() {
           as="h1"
           eyebrow="Resume"
           title="Experience"
-          lead="Roughly ten years across five data-heavy domains. Project write-ups live in the case studies; this is the timeline."
+          lead="Roughly ten years across six data-heavy domains. Project write-ups live in the case studies; this is the timeline."
         />
         {RESUME_PDF_AVAILABLE && (
           <a

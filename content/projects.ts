@@ -14,11 +14,11 @@ export const projects: Project[] = [
     slug: "di-calculator",
     title: "DI Calculator",
     tagline:
-      "A browser-based tool for PPG-1 disproportionate impact analysis in California Community Colleges, with privacy protections on every exported report.",
+      "A free, browser-based tool for PPG-1 disproportionate impact analysis in California Community Colleges, with privacy protections on every exported report.",
     summary:
-      "A browser-based tool for PPG-1 disproportionate impact analysis in California Community Colleges. It turns the Chancellor's Office methodology into results practitioners can read and researchers can verify, with privacy protections on every exported report and all processing in the browser.",
+      "A free, browser-based tool for PPG-1 disproportionate impact analysis in California Community Colleges, no account needed. It turns the Chancellor's Office methodology into results practitioners can read and researchers can verify, with privacy protections on every exported report and all processing in the browser.",
     context: "Independent product",
-    period: "Public demo · available for pilots",
+    period: "Live · free to use, no account needed",
     categories: ["Data Products", "Analytics", "Data Science", "AI"],
     roles: [
       "Data Analyst",
@@ -52,7 +52,7 @@ export const projects: Project[] = [
     summary:
       "A Python pipeline that collects and structures program learning-outcome information from 300+ program websites and generates 300+ formatted Excel workbooks. It replaced roughly two months of manual copy-paste effort and removed the anticipated need for temporary staffing.",
     context: "Institutional research, California community college",
-    period: "Since 2024",
+    period: "2024 – 2026",
     categories: ["Automation", "Business Analysis", "Analytics"],
     roles: [
       "Business Process Automation",
@@ -270,7 +270,7 @@ export const projects: Project[] = [
     summary:
       "Analyzed two years of course and program data to determine which programs crossed the online-course threshold that triggers institutional review. The analysis identified approximately 70 programs and gave accreditation stakeholders a defensible, documented answer.",
     context: "Institutional research, California community college",
-    period: "Since 2024",
+    period: "2024 – 2026",
     categories: ["Analytics", "Business Analysis"],
     roles: ["Data Analyst", "Senior Data Analyst", "Business Analyst"],
     skills: [
@@ -291,7 +291,7 @@ export const projects: Project[] = [
     summary:
       "A Power BI dashboard spanning four academic years of zero-cost-textbook course data, with a proper data model underneath and a stakeholder-friendly surface on top for tracking institutional progress on course material affordability.",
     context: "Institutional research, Orange Coast College",
-    period: "Since 2024",
+    period: "2024 – 2026",
     categories: ["BI", "Analytics"],
     roles: ["Data Analyst", "Senior Data Analyst", "Business Analyst"],
     skills: [
@@ -311,7 +311,7 @@ export const projects: Project[] = [
     summary:
       "A dashboard translating student completion timelines into a form leadership and program stakeholders can interrogate, designed around the questions people actually ask in program review rather than the shape of the source tables.",
     context: "Institutional research, Orange Coast College",
-    period: "Since 2024",
+    period: "2024 – 2026",
     categories: ["BI", "Analytics"],
     roles: ["Data Analyst", "Senior Data Analyst", "Business Analyst"],
     skills: [

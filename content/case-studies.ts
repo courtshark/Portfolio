@@ -25,7 +25,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: "p",
-            text: "DI Calculator answers one question well: which student groups are achieving an outcome at a different rate than everyone else, beyond the margin of error? It implements the PPG-1 method published by the California Community Colleges Chancellor's Office and reports each group using the four official states: Disproportionately Lower, No Disproportionate Impact, Disproportionately Higher, or Insufficient Data. It runs entirely in the browser, and every exported or printed report applies small-group and complementary suppression. A public demo with synthetic data is at demo.di-calculator.com.",
+            text: "DI Calculator answers one question well: which student groups are achieving an outcome at a different rate than everyone else, beyond the margin of error? It implements the PPG-1 method published by the California Community Colleges Chancellor's Office and reports each group using the four official states: Disproportionately Lower, No Disproportionate Impact, Disproportionately Higher, or Insufficient Data. It runs entirely in the browser, and every exported or printed report applies small-group and complementary suppression. It is free to use at app.di-calculator.com, with no account needed. A public demo with synthetic data is at demo.di-calculator.com.",
           },
           {
             type: "p",
@@ -71,7 +71,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: "p",
-            text: "DI Calculator is an independent product, written from the public CCCCO PPG-1 documentation. It ships with synthetic sample data only, and it links to the Chancellor's Office methodology notes so anyone can check the approach against the source. A public demo shows the full workflow with synthetic data; institutions can arrange pilots for use with their own data.",
+            text: "DI Calculator is an independent product, written from the public CCCCO PPG-1 documentation. It ships with synthetic sample data only, and it links to the Chancellor's Office methodology notes so anyone can check the approach against the source. Colleges can use it free with their own data, no account needed. A separate public demo shows the full workflow with synthetic data.",
           },
           {
             type: "p",
@@ -146,7 +146,7 @@ export const caseStudies: CaseStudy[] = [
               "Insufficient Data is a real result, applied consistently in every view.",
               "Privacy on published output. The on-screen workbook is the analyst's private view. CSV and print output apply small-group and complementary suppression, and are withheld when suppressed values could be reconstructed from related totals.",
               "Extensions are labeled as extensions. Intersectional comparisons and year-over-year trend arrows are marked as DI Calculator aids, not part of the official PPG-1 procedure.",
-              "A public demo, not a public upload. The demo uses synthetic data with import disabled, so no one is invited to put student records into a public site.",
+              "A separate demo for exploring. The demo uses synthetic data with import disabled, so anyone can try the full workflow without touching student records. The free calculator is where people bring their own data, and it is processed in their browser.",
             ],
           },
         ],
@@ -251,7 +251,7 @@ function classify(group: GroupResult, moe: number): Status {
         blocks: [
           {
             type: "p",
-            text: "DI Calculator is live at di-calculator.com, with a public demo at demo.di-calculator.com that uses synthetic data. It performs the PPG-1 disproportionate impact calculation in the browser, applies privacy protections to every published report, and is backed by 358 automated tests. Colleges and districts can contact me at cyoungberg@di-calculator.com about pilots and institutional use. It stands as the clearest public demonstration of what I do: take a method buried in policy documents and manual process, and turn it into a system people can actually use.",
+            text: "DI Calculator is live at di-calculator.com and free to use, no account needed, with a public demo at demo.di-calculator.com that uses synthetic data. It performs the PPG-1 disproportionate impact calculation in the browser, applies privacy protections to every published report, and is backed by 358 automated tests. Colleges and districts can contact me at cyoungberg@di-calculator.com about institutional use. It stands as the clearest public demonstration of what I do: take a method buried in policy documents and manual process, and turn it into a system people can actually use.",
           },
         ],
       },

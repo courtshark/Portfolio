@@ -8,7 +8,7 @@ import { skillGroups } from "@/content/skills";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Ten years across public safety data, clinical research, healthcare technology, customer success operations, and higher education analytics, all doing one consistent job: turning messy data and manual processes into useful systems.",
+    "Ten years across public safety data, clinical research, healthcare technology, customer success operations, higher education analytics, and animal health technology, all doing one consistent job: turning messy data and manual processes into useful systems.",
 };
 
 export default function AboutPage() {
@@ -18,8 +18,8 @@ export default function AboutPage() {
         <SectionHeading
           as="h1"
           eyebrow="About"
-          title="The same job, five different costumes"
-          lead="My career looks varied on paper: 9-1-1 databases, clinical research, healthcare technology, customer success, higher education. Underneath, it has been one job the whole time."
+          title="The same job, six different costumes"
+          lead="My career looks varied on paper: 9-1-1 databases, clinical research, healthcare technology, customer success, higher education, animal health. Underneath, it has been one job the whole time."
         />
 
         <div className="mt-10 max-w-prose space-y-5 leading-relaxed text-ink-soft">
@@ -48,10 +48,22 @@ export default function AboutPage() {
             Higher education is where all of it converged. At Coastline College I built retention
             models, scraped public program requirements to find students already eligible for
             certificates, and ran compliance data workflows. At Orange Coast College, as a Senior
-            Research Analyst, I automate institutional processes, build dashboards leadership
-            actually uses, and translate methodology into decisions. DI Calculator, an independent
+            Research Analyst, I automated institutional processes, built dashboards leadership
+            actually used, and translated methodology into decisions. DI Calculator, an independent
             browser-based tool implementing the California Community Colleges PPG-1 methodology, is
             that whole career in miniature: statistics, product thinking, and translation, shipped.
+            It&rsquo;s free to use.
+          </p>
+          <p>
+            Today I test software at Antech Diagnostics, a veterinary diagnostics company. I work on
+            the contract, pricing, and sales applications, and my job is to find what breaks before
+            anyone else does.
+          </p>
+          <p>
+            Animals are the other thread. I studied zoology, and for the past couple of years
+            I&rsquo;ve fostered kittens on and off, giving them space and getting them used to people
+            so they&rsquo;re ready for a home. I&rsquo;d like to put the same data and automation
+            skills to work for shelters, rescues, and conservation groups.
           </p>
           <p>
             The common thread is not an industry or a stack. It&rsquo;s a habit: find the thing that

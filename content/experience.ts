@@ -11,7 +11,7 @@ import type { ExperienceEntry } from "@/lib/types";
 export const experience: ExperienceEntry[] = [
   {
     role: "Oracle APEX & SQL QA Tester",
-    org: "Antech Diagnostics",
+    org: "Antech Diagnostics, a veterinary diagnostics company",
     period: "August 2026 – present",
     domain: "Quality Assurance & Testing",
     bullets: [

@@ -62,10 +62,10 @@ export default function Home() {
                 {flagshipProject.title}
               </h2>
               <p className="mt-4 max-w-xl leading-relaxed text-muted">
-                A browser-based tool for PPG-1 disproportionate impact analysis in California
-                Community Colleges. It turns the Chancellor&rsquo;s Office methodology into results
-                practitioners can read and researchers can verify, with privacy protections on every
-                exported report and all processing in the browser.
+                A free, browser-based tool for PPG-1 disproportionate impact analysis in California
+                Community Colleges, no account needed. It turns the Chancellor&rsquo;s Office
+                methodology into results practitioners can read and researchers can verify, with
+                privacy protections on every exported report and all processing in the browser.
               </p>
               <ul className="mt-6 flex flex-wrap gap-2" aria-label="Key capabilities">
                 {["PPG-1 Analysis", "Privacy by Design", "Browser-Based", "Public Demo"].map(
@@ -77,8 +77,8 @@ export default function Home() {
                 )}
               </ul>
               <div className="mt-8 flex flex-wrap gap-3">
-                <ButtonLink href={site.flagshipUrl} external>
-                  Visit DI Calculator
+                <ButtonLink href={site.appUrl} external>
+                  Use DI Calculator Free
                 </ButtonLink>
                 <ButtonLink href={site.demoUrl} variant="secondary" external>
                   Try the Public Demo
@@ -182,10 +182,10 @@ export default function Home() {
           <SectionHeading
             id="journey-heading"
             eyebrow="Professional journey"
-            title="Five domains, one common thread"
-            lead="Five very different environments, one constant: high-stakes data, messy systems, and stakeholders who needed a translator."
+            title="Six domains, one common thread"
+            lead="Six very different environments, one constant: high-stakes data, messy systems, and stakeholders who needed a translator."
           />
-          <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {domains.map((domain, i) => (
               <li key={domain.title} className="rounded-xl border border-border bg-background p-5">
                 <p className="font-mono text-xs text-faint">0{i + 1}</p>
@@ -194,6 +194,23 @@ export default function Home() {
               </li>
             ))}
           </ol>
+        </Container>
+      </section>
+
+      {/* Animals */}
+      <section aria-labelledby="animals-heading" className="border-b border-border">
+        <Container className="py-12 sm:py-16">
+          <SectionHeading
+            id="animals-heading"
+            title="Also close to home: animals"
+            lead="My degree is in Biological Sciences and Zoology, and I foster kittens. If you run a shelter, rescue, or conservation group and manual data work is eating your week, I'd love to help."
+          />
+          <Link
+            href="/contact"
+            className="mt-5 inline-block text-sm font-medium text-accent-strong underline underline-offset-4 hover:text-accent"
+          >
+            Get in touch
+          </Link>
         </Container>
       </section>
 

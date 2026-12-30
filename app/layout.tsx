@@ -33,14 +33,15 @@ export const metadata: Metadata = {
   },
   description: seoDescription,
   alternates: {
-    canonical: "/",
+    // Relative, so each page names itself as canonical instead of the home page.
+    canonical: "./",
   },
   openGraph: {
     type: "website",
     siteName: site.name,
     title: seoTitle,
     description: seoDescription,
-    url: site.url,
+    url: "./",
   },
   twitter: {
     card: "summary_large_image",
