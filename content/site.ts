@@ -3,7 +3,7 @@ export const site = {
   role: "Data, Automation & Analytics",
   headline: "I turn messy data and manual processes into useful systems.",
   intro:
-    "I make DI Calculator, a free PPG-1 disproportionate impact tool for California community colleges. I've spent over a decade in analytics and automation, including three years in community college institutional research, building dashboards, predictive models, and Python pipelines that replace manual work.",
+    "I built DI Calculator, a free tool for measuring disproportionate impact at California community colleges. I've spent more than a decade in analytics and automation, including three years in community college institutional research.",
   differentiator:
     "Not just analyzing problems, but building the systems that make better decisions easier.",
   openTo: "Open to interesting problems and good conversations.",

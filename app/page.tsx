@@ -14,7 +14,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section aria-labelledby="hero-heading" className="border-b border-border">
-        <Container className="py-20 sm:py-28">
+        <Container className="py-12 sm:py-16">
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-accent-strong">
             {site.role}
           </p>
@@ -29,7 +29,7 @@ export default function Home() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <ButtonLink href={site.appUrl} external>
-              Use DI Calculator Free
+              Open DI Calculator
             </ButtonLink>
             <ButtonLink href="/projects" variant="secondary">
               View My Work
@@ -50,7 +50,7 @@ export default function Home() {
 
       {/* Flagship */}
       <section aria-labelledby="flagship-heading" className="border-b border-border bg-surface">
-        <Container className="py-16 sm:py-24">
+        <Container className="py-12 sm:py-16">
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <div>
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-accent-strong">
@@ -63,10 +63,10 @@ export default function Home() {
                 {flagshipProject.title}
               </h2>
               <p className="mt-4 max-w-xl leading-relaxed text-muted">
-                Open a CSV or Excel file, or paste in a table, and it turns the Chancellor&rsquo;s
-                Office methodology into results practitioners can read and researchers can verify.
-                There is no account to create, your data is processed in the browser, and every
-                exported report has privacy protections applied.
+                DI Calculator takes a CSV file, an Excel file, or a pasted table and applies the
+                Chancellor&rsquo;s Office PPG-1 methodology. Practitioners can read the results, and
+                researchers can verify them. You don&rsquo;t need an account, your data is processed
+                in your browser, and every exported report has privacy protections applied.
               </p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <ButtonLink href={site.demoUrl} external>
@@ -89,7 +89,7 @@ export default function Home() {
 
       {/* Selected impact */}
       <section aria-labelledby="impact-heading" className="border-b border-border">
-        <Container className="py-16 sm:py-24">
+        <Container className="py-12 sm:py-16">
           <SectionHeading
             id="impact-heading"
             eyebrow="Selected impact"
@@ -111,7 +111,7 @@ export default function Home() {
 
       {/* What I do */}
       <section aria-labelledby="what-heading" className="border-b border-border bg-surface">
-        <Container className="py-16 sm:py-24">
+        <Container className="py-12 sm:py-16">
           <SectionHeading
             id="what-heading"
             eyebrow="What I do"
@@ -141,7 +141,7 @@ export default function Home() {
 
       {/* Selected projects */}
       <section aria-labelledby="projects-heading" className="border-b border-border">
-        <Container className="py-16 sm:py-24">
+        <Container className="py-12 sm:py-16">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <SectionHeading
               id="projects-heading"
@@ -167,7 +167,7 @@ export default function Home() {
 
       {/* Professional journey */}
       <section aria-labelledby="journey-heading" className="border-b border-border bg-surface">
-        <Container className="py-16 sm:py-24">
+        <Container className="py-12 sm:py-16">
           <SectionHeading
             id="journey-heading"
             eyebrow="Professional journey"
@@ -188,7 +188,7 @@ export default function Home() {
 
       {/* Contact CTA */}
       <section aria-labelledby="contact-heading">
-        <Container className="py-16 sm:py-24">
+        <Container className="py-12 sm:py-16">
           <div className="rounded-2xl border border-accent-border bg-accent-soft px-6 py-12 text-center sm:px-12">
             <h2
               id="contact-heading"
