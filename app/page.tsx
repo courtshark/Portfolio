@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { ButtonLink } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { Tag } from "@/components/ui/Tag";
 import { ProjectCard } from "@/components/project/ProjectCard";
 import { EquityCalculatorFlow } from "@/components/diagrams/EquityCalculatorFlow";
 import { site, domains, whatIDo, impactStats } from "@/content/site";
@@ -17,7 +16,7 @@ export default function Home() {
       <section aria-labelledby="hero-heading" className="border-b border-border">
         <Container className="py-20 sm:py-28">
           <p className="text-sm font-semibold uppercase tracking-[0.14em] text-accent-strong">
-            {site.name} · {site.role}
+            {site.role}
           </p>
           <h1
             id="hero-heading"
@@ -64,25 +63,13 @@ export default function Home() {
                 {flagshipProject.title}
               </h2>
               <p className="mt-4 max-w-xl leading-relaxed text-muted">
-                A free, browser-based tool for PPG-1 disproportionate impact analysis in California
-                Community Colleges, no account needed. It turns the Chancellor&rsquo;s Office
-                methodology into results practitioners can read and researchers can verify, with
-                privacy protections on every exported report and all processing in the browser.
+                Open a CSV or Excel file, or paste in a table, and it turns the Chancellor&rsquo;s
+                Office methodology into results practitioners can read and researchers can verify.
+                There is no account to create, your data is processed in the browser, and every
+                exported report has privacy protections applied.
               </p>
-              <ul className="mt-6 flex flex-wrap gap-2" aria-label="Key capabilities">
-                {["PPG-1 Analysis", "Privacy by Design", "Browser-Based", "Public Demo"].map(
-                  (item) => (
-                    <li key={item}>
-                      <Tag tone="accent">{item}</Tag>
-                    </li>
-                  )
-                )}
-              </ul>
               <div className="mt-8 flex flex-wrap gap-3">
-                <ButtonLink href={site.appUrl} external>
-                  Use DI Calculator Free
-                </ButtonLink>
-                <ButtonLink href={site.demoUrl} variant="secondary" external>
+                <ButtonLink href={site.demoUrl} external>
                   Try the Public Demo
                 </ButtonLink>
                 <ButtonLink href={`/projects/${flagshipProject.slug}`} variant="secondary">
