@@ -71,7 +71,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: "p",
-            text: "DI Calculator is an independent product, written from the public CCCCO PPG-1 documentation. I started a basic PPG-1 calculator in an earlier role, but this isn't that tool: I rebuilt it independently, from scratch. It ships with synthetic sample data only, and it links to the Chancellor's Office methodology notes so anyone can check the approach against the source. Colleges can use it free with their own data, no account needed. A separate public demo shows the full workflow with synthetic data.",
+            text: "DI Calculator is an independent product, written from the public CCCCO PPG-1 documentation. I started a basic PPG-1 calculator in an earlier role, but this isn't that tool: I built this one independently, from scratch. It ships with synthetic sample data only, and it links to the Chancellor's Office methodology notes so anyone can check the approach against the source. Colleges can use it free with their own data, no account needed. A separate public demo shows the full workflow with synthetic data.",
           },
           {
             type: "p",
@@ -145,7 +145,7 @@ export const caseStudies: CaseStudy[] = [
               "Simple and Technical modes. Plain language first; rates, margins of error, counts, and the full arithmetic one click away.",
               "Insufficient Data is a real result, applied consistently in every view.",
               "Privacy on published output. The on-screen workbook is the analyst's private view. CSV and print output apply small-group and complementary suppression, and are withheld when suppressed values could be reconstructed from related totals.",
-              "Extensions are labeled as extensions. Intersectional comparisons and year-over-year trend arrows are marked as DI Calculator aids, not part of the official PPG-1 procedure.",
+              "Extensions are labeled as extensions. Intersectional comparisons and gap changes between periods are marked as DI Calculator aids, not part of the official PPG-1 procedure.",
               "A separate demo for exploring. The demo uses synthetic data with import disabled, so anyone can try the full workflow without touching student records. The free calculator is where people bring their own data, and it is processed in their browser.",
             ],
           },
@@ -237,7 +237,7 @@ function classify(group: GroupResult, moe: number): Status {
         blocks: [
           {
             type: "p",
-            text: "A client-side application built with React 19, TypeScript in strict mode, Vite, and Zustand for state, with ExcelJS handling .xlsx parsing. Everything runs in the browser: parsing, validation, the PPG-1 engine, and the privacy plan. Student data is never uploaded to a server, which is both a privacy stance and an operational one, since there is no data-retention surface to secure. The calculation and privacy logic are isolated from the UI and covered by 358 automated tests, so the statistical behavior can be verified on its own.",
+            text: "A client-side application built with React 19, TypeScript in strict mode, Vite, and Zustand for state, with ExcelJS handling .xlsx parsing. Everything runs in the browser: parsing, validation, the PPG-1 engine, and the privacy plan. Student data is never uploaded to a server, which is both a privacy stance and an operational one, since there is no data-retention surface to secure. The calculation and privacy logic are isolated from the UI and covered by 387 automated tests, so the statistical behavior can be verified on its own.",
           },
           {
             type: "p",
@@ -251,7 +251,7 @@ function classify(group: GroupResult, moe: number): Status {
         blocks: [
           {
             type: "p",
-            text: "DI Calculator is live at di-calculator.com and free to use, no account needed, with a public demo at demo.di-calculator.com that uses synthetic data. It performs the PPG-1 disproportionate impact calculation in the browser, applies privacy protections to every published report, and is backed by 358 automated tests. Colleges can use it free. For training or custom work, contact me at cyoungberg@di-calculator.com. It stands as the clearest public demonstration of what I do: take a method buried in policy documents and manual process, and turn it into a system people can actually use.",
+            text: "DI Calculator is live at di-calculator.com and free to use, no account needed, with a public demo at demo.di-calculator.com that uses synthetic data. It performs the PPG-1 disproportionate impact calculation in the browser, applies privacy protections to every published report, and is backed by 387 automated tests. Colleges can use it free. For training or custom work, contact me at cyoungberg@di-calculator.com. It stands as the clearest public demonstration of what I do: take a method buried in policy documents and manual process, and turn it into a system people can actually use.",
           },
         ],
       },

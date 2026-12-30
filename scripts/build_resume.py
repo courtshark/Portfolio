@@ -50,7 +50,7 @@ EXPERIENCE = [
         "Analyzed two years of course and program data for ACCJC accreditation review; identified and submitted 70 programs with 50%+ online availability.",
         "Created the Department of Defense XML process translating ~1,600 catalog courses into an annual upload-ready compliance file for military tuition assistance.",
         "Built Power BI dashboards tracking four academic years of Zero Cost Textbook data, plus a Time to Completion dashboard for student progress and program effectiveness.",
-        "Built a basic web-based PPG-1 disproportionate-impact calculator (separate from DI Calculator, which I later rebuilt from scratch, independently), plus SQL reports, dashboards, and data tools supporting equity-centered decision-making.",
+        "Built a basic web-based PPG-1 disproportionate-impact calculator (separate from DI Calculator, which I later built from scratch, independently), plus SQL reports, dashboards, and data tools supporting equity-centered decision-making.",
     ]),
     ("Retention Research Analyst", "Coastline College", "June 2023 – April 2024", [
         "Developed and implemented data-driven projects under the guidance of the Dean of Institutional Effectiveness.",

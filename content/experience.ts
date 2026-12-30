@@ -33,7 +33,7 @@ export const experience: ExperienceEntry[] = [
       "Analyzed two years of course and program data for ACCJC accreditation review, identifying and submitting 70 programs with more than 50% online availability.",
       "Created the Department of Defense XML file process translating ~1,600 catalog courses into an annual upload-ready compliance file for military tuition assistance.",
       "Built Power BI dashboards tracking four academic years of Zero Cost Textbook data, plus a Time to Completion dashboard for analyzing student progress and program effectiveness.",
-      "Built a basic web-based PPG-1 calculator to help faculty and staff identify equity gaps in student outcomes. DI Calculator is a separate tool that I later rebuilt from scratch, independently.",
+      "Built a basic web-based PPG-1 calculator to help faculty and staff identify equity gaps in student outcomes. DI Calculator is a separate tool that I later built from scratch, independently.",
       "Created SQL reports, dashboards, and data tools, and supported equity-centered data coaching that helped faculty, classified professionals, and managers use outcome data for inquiry and decision-making.",
     ],
   },
