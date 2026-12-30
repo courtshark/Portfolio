@@ -23,7 +23,7 @@ export default function ResumePage() {
           as="h1"
           eyebrow="Resume"
           title="Experience"
-          lead="Roughly ten years across six data-heavy domains. Project write-ups live in the case studies; this is the timeline."
+          lead="Over a decade across six data-heavy domains. Project write-ups live in the case studies; this is the timeline."
         />
         {RESUME_PDF_AVAILABLE && (
           <a

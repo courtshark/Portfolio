@@ -29,9 +29,11 @@ export default function Home() {
             {site.intro}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink href="/projects">View My Work</ButtonLink>
-            <ButtonLink href={site.flagshipUrl} variant="secondary" external>
-              Explore DI Calculator
+            <ButtonLink href={site.appUrl} external>
+              Use DI Calculator Free
+            </ButtonLink>
+            <ButtonLink href="/projects" variant="secondary">
+              View My Work
             </ButtonLink>
           </div>
           <div className="mt-6 space-y-1 text-sm text-faint">
@@ -105,7 +107,7 @@ export default function Home() {
             id="impact-heading"
             eyebrow="Selected impact"
             title="Real numbers from real work"
-            lead="No vanity metrics. Each of these is a specific, verifiable outcome from a project on this site."
+            lead="Each number comes from a case study on this site."
           />
           <dl className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3">
             {impactStats.map((stat) => (
@@ -194,23 +196,6 @@ export default function Home() {
               </li>
             ))}
           </ol>
-        </Container>
-      </section>
-
-      {/* Animals */}
-      <section aria-labelledby="animals-heading" className="border-b border-border">
-        <Container className="py-12 sm:py-16">
-          <SectionHeading
-            id="animals-heading"
-            title="Also close to home: animals"
-            lead="My degree is in Biological Sciences and Zoology, and I foster kittens. If you run a shelter, rescue, or conservation group and manual data work is eating your week, I'd love to help."
-          />
-          <Link
-            href="/contact"
-            className="mt-5 inline-block text-sm font-medium text-accent-strong underline underline-offset-4 hover:text-accent"
-          >
-            Get in touch
-          </Link>
         </Container>
       </section>
 

@@ -3,7 +3,7 @@ export const site = {
   role: "Data, Automation & Analytics",
   headline: "I turn messy data and manual processes into useful systems.",
   intro:
-    "For over a decade, I've worked across analytics, automation, and product development, building decision-support applications, predictive models, dashboards, and Python pipelines that replace manual work. My experience spans higher education, healthcare technology, customer operations, clinical research, public-safety data, and animal health.",
+    "I make DI Calculator, a free PPG-1 disproportionate impact tool for California community colleges. I've spent over a decade in analytics and automation, including three years in community college institutional research, building dashboards, predictive models, and Python pipelines that replace manual work.",
   differentiator:
     "Not just analyzing problems, but building the systems that make better decisions easier.",
   openTo: "Open to interesting problems and good conversations.",
@@ -84,5 +84,5 @@ export const impactStats = [
   { value: "~2 months", label: "of manual effort saved in one cycle" },
   { value: "~1,600", label: "courses in the annual DoD TA XML workflow" },
   { value: "~70", label: "online programs identified for institutional review" },
-  { value: "0.719", label: "ROC AUC, interpretable retention model" },
+  { value: "0.679", label: "ROC AUC for the retention model, checked against real outreach" },
 ] as const;

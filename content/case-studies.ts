@@ -71,7 +71,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: "p",
-            text: "DI Calculator is an independent product, written from the public CCCCO PPG-1 documentation. It ships with synthetic sample data only, and it links to the Chancellor's Office methodology notes so anyone can check the approach against the source. Colleges can use it free with their own data, no account needed. A separate public demo shows the full workflow with synthetic data.",
+            text: "DI Calculator is an independent product, written from the public CCCCO PPG-1 documentation. I started a basic PPG-1 calculator in an earlier role, but this isn't that tool: I rebuilt it independently, from scratch. It ships with synthetic sample data only, and it links to the Chancellor's Office methodology notes so anyone can check the approach against the source. Colleges can use it free with their own data, no account needed. A separate public demo shows the full workflow with synthetic data.",
           },
           {
             type: "p",
@@ -85,7 +85,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: "p",
-            text: "Everything: product definition, methodology research, interaction design, implementation, validation, and deployment. I used AI coding tools to speed up implementation, with review, while owning the methodology decisions, the validation logic, and every judgment call about how results are computed and communicated. The statistical correctness is mine to defend, and I can.",
+            text: "I set the direction: what the tool should do, who it's for, and the method it follows. From there I worked with AI coding tools to design, build, and test it, including checking the calculations against the published PPG-1 documentation. You don't have to take that on trust: the tool shows the arithmetic behind each result, so anyone can check a number against the source.",
           },
         ],
       },
@@ -110,27 +110,27 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: "p",
-            text: "PPG-1 compares each subgroup's success rate to the rate of all other students combined: PPG-1 = subgroup rate − all-other rate. A negative gap alone is not enough to flag disproportionate impact. The gap must also exceed a margin-of-error threshold that accounts for subgroup size, so small groups aren't flagged (or cleared) on statistical noise.",
+            text: "PPG-1 compares each subgroup's success rate to the rate of all other students combined: PPG-1 = subgroup rate − all-other rate. A negative gap alone is not enough to flag disproportionate impact. The gap must also reach a margin-of-error threshold based on the subgroup's size and its own success rate, so small groups aren't flagged (or cleared) on statistical noise.",
           },
           {
             type: "table",
             caption: "Illustrative PPG-1 output (synthetic data)",
             synthetic: true,
-            headers: ["Group", "n", "Rate", "All-other rate", "PPG-1", "Status"],
+            headers: ["Group", "n", "Rate", "All-other rate", "PPG-1", "Margin of error", "Status"],
             rows: [
-              ["Group A", "412", "71.4%", "69.8%", "+1.6 pts", "No Disproportionate Impact"],
-              ["Group B", "138", "61.1%", "70.9%", "−9.8 pts", "Disproportionately Lower"],
-              ["Group C", "57", "66.7%", "70.2%", "−3.5 pts", "No Disproportionate Impact (within margin of error)"],
-              ["Group D", "8", "—", "—", "—", "Insufficient Data (n ≤ 10)"],
+              ["Black or African American", "160", "68.1%", "76.0%", "−7.9 pts", "±7.2 pts", "Disproportionately Lower"],
+              ["Hispanic/Latino", "1,048", "71.6%", "79.1%", "−7.5 pts", "±2.7 pts", "Disproportionately Lower"],
+              ["Filipino", "103", "80.6%", "75.2%", "+5.4 pts", "±7.6 pts", "No Disproportionate Impact"],
+              ["Any group of 10 or fewer", "≤ 10", "—", "—", "—", "—", "Insufficient Data"],
             ],
           },
           {
             type: "p",
-            text: "Synthetic data. Group B's margin-of-error threshold at n = 138 is about ±8.3 points, so −9.8 exceeds it and the group is flagged as Disproportionately Lower. Group C's threshold is about ±13 points, so −3.5 stays within the margin and is not flagged.",
+            text: "These rows come from the student-level sample built into the tool (Course Success, 2024-25). It's synthetic data, and you can load it to check them. The margin of error is 1.96 × √(rate × (1 − rate) ÷ n), with a 2-point minimum. For 160 students at 68.1%, that is ±7.2 points, so a gap of −7.9 is flagged. Filipino students in the sample are 5.4 points above everyone else, but their margin is ±7.6, so that gap is not a finding.",
           },
           {
             type: "p",
-            text: "The tool also computes a students-to-close-the-gap estimate for each group with disproportionate impact: the number of additional successful outcomes that would bring the group in line. This turns an abstract percentage into a concrete, discussable target. 'About 14 more students succeeding' is something a program can plan around.",
+            text: "The tool also computes a students-to-close-the-gap estimate for each group with disproportionate impact: the number of additional successful outcomes that would bring the group in line. This turns an abstract percentage into a concrete, discussable target. 'About 13 more students succeeding' is something a program can plan around.",
           },
         ],
       },
@@ -241,7 +241,7 @@ function classify(group: GroupResult, moe: number): Status {
           },
           {
             type: "p",
-            text: "I used AI coding tools to move faster on implementation, and treated their output the way I'd treat a junior developer's: reviewed, tested, and corrected. The methodology layer, meaning what gets computed, when a group is flagged, and how edge cases resolve, was specified and verified by hand against the published PPG-1 documentation. DI Calculator is a clean-room implementation written from those public documents.",
+            text: "I used AI coding tools for both the code and the checking. The rules come from the Chancellor's Office 2022 PPG-1 note: what gets computed, when a group is flagged, and how small groups are handled. Automated tests run the calculation engine against the worked example published in that note, and the results match. DI Calculator was written from scratch, working from those public documents.",
           },
         ],
       },
@@ -251,7 +251,7 @@ function classify(group: GroupResult, moe: number): Status {
         blocks: [
           {
             type: "p",
-            text: "DI Calculator is live at di-calculator.com and free to use, no account needed, with a public demo at demo.di-calculator.com that uses synthetic data. It performs the PPG-1 disproportionate impact calculation in the browser, applies privacy protections to every published report, and is backed by 358 automated tests. Colleges and districts can contact me at cyoungberg@di-calculator.com about institutional use. It stands as the clearest public demonstration of what I do: take a method buried in policy documents and manual process, and turn it into a system people can actually use.",
+            text: "DI Calculator is live at di-calculator.com and free to use, no account needed, with a public demo at demo.di-calculator.com that uses synthetic data. It performs the PPG-1 disproportionate impact calculation in the browser, applies privacy protections to every published report, and is backed by 358 automated tests. Colleges can use it free. For training or custom work, contact me at cyoungberg@di-calculator.com. It stands as the clearest public demonstration of what I do: take a method buried in policy documents and manual process, and turn it into a system people can actually use.",
           },
         ],
       },
@@ -451,7 +451,7 @@ function classify(group: GroupResult, moe: number): Status {
   {
     slug: "certificate-eligibility-pipeline",
     subtitle:
-      "Combining public program requirements with student records to find hundreds of students already eligible for certificates.",
+      "Combining public program requirements with student records to find 200+ students who may already qualify for certificates.",
     sections: [
       {
         id: "executive-summary",

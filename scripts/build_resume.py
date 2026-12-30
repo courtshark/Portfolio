@@ -46,15 +46,15 @@ EXPERIENCE = [
     ]),
     ("Senior Research Analyst", "Orange Coast College", "April 2024 – July 2026", [
         "Developed and supported institutional effectiveness projects spanning instructional planning, accreditation, compliance reporting, student success, and faculty access to program data.",
-        "Automated PSLO and required-course data collection from 300+ program websites using Python, generating 300+ customized Excel workbooks. Cut roughly two months of manual preparation and eliminated the need for temporary staffing.",
+        "Automated PSLO and required-course data collection from 300+ program websites using Python, generating 300+ customized Excel workbooks. Cut roughly two months of manual preparation and removed or reduced the anticipated need for temporary staffing.",
         "Analyzed two years of course and program data for ACCJC accreditation review; identified and submitted 70 programs with 50%+ online availability.",
         "Created the Department of Defense XML process translating ~1,600 catalog courses into an annual upload-ready compliance file for military tuition assistance.",
         "Built Power BI dashboards tracking four academic years of Zero Cost Textbook data, plus a Time to Completion dashboard for student progress and program effectiveness.",
-        "Built a web-based PPG-1 disproportionate-impact calculator and created SQL reports, dashboards, and data tools supporting equity-centered decision-making.",
+        "Built a basic web-based PPG-1 disproportionate-impact calculator (separate from DI Calculator, which I later rebuilt from scratch, independently), plus SQL reports, dashboards, and data tools supporting equity-centered decision-making.",
     ]),
     ("Retention Research Analyst", "Coastline College", "June 2023 – April 2024", [
         "Developed and implemented data-driven projects under the guidance of the Dean of Institutional Effectiveness.",
-        "Engineered a Python web scraper extracting academic course-offering data from 500+ websites; merged results with student records via SQL, identifying 200+ students eligible for certificates.",
+        "Engineered a Python web scraper extracting academic course-offering data from 500+ public program and course pages; merged results with student records via SQL, identifying 200+ students potentially eligible for certificates.",
         "Built interpretable retention models (logistic regression, ROC AUC ≈ 0.719; outreach validation ≈ 0.679) to prioritize student outreach.",
         "Created Power BI dashboards on degree and certificate attainment across demographic factors; produced weekly enrollment, drop, and Pell Grant reporting.",
     ]),

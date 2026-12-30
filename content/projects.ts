@@ -50,7 +50,7 @@ export const projects: Project[] = [
     tagline:
       "Automating a two-month manual institutional research process across 300+ program websites.",
     summary:
-      "A Python pipeline that collects and structures program learning-outcome information from 300+ program websites and generates 300+ formatted Excel workbooks. It replaced roughly two months of manual copy-paste effort and removed the anticipated need for temporary staffing.",
+      "A Python pipeline that collects and structures program learning-outcome information from 300+ program websites and generates 300+ formatted Excel workbooks. It replaced roughly two months of manual copy-paste effort and removed or reduced the anticipated need for temporary staffing.",
     context: "Institutional research, California community college",
     period: "2024 – 2026",
     categories: ["Automation", "Business Analysis", "Analytics"],
@@ -83,7 +83,7 @@ export const projects: Project[] = [
     slug: "certificate-eligibility-pipeline",
     title: "Certificate Eligibility Discovery Pipeline",
     tagline:
-      "An end-to-end pipeline that found hundreds of students already eligible for certificates they never claimed.",
+      "An end-to-end pipeline that found 200+ students who may already qualify for certificates they never claimed.",
     summary:
       "Scraped 500+ public program and course pages with Python and R, structured the certificate requirements, joined them against student records with SQL, and applied business-rule matching. The pipeline identified 200+ potentially eligible students and fed an operational outreach effort.",
     context: "Retention research, Coastline College",
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     ],
     metrics: [
       { value: "500+", label: "public pages scraped" },
-      { value: "200+", label: "eligible students identified" },
+      { value: "200+", label: "potentially eligible students identified" },
     ],
     featured: true,
     confidential: true,

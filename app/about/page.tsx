@@ -46,8 +46,8 @@ export default function AboutPage() {
           </p>
           <p>
             Higher education is where all of it converged. At Coastline College I built retention
-            models, scraped public program requirements to find students already eligible for
-            certificates, and ran compliance data workflows. At Orange Coast College, as a Senior
+            models, scraped public program requirements to find students who might already
+            qualify for certificates, and ran compliance data workflows. At Orange Coast College, as a Senior
             Research Analyst, I automated institutional processes, built dashboards leadership
             actually used, and translated methodology into decisions. DI Calculator, an independent
             browser-based tool implementing the California Community Colleges PPG-1 methodology, is
@@ -62,8 +62,7 @@ export default function AboutPage() {
           <p>
             Animals are the other thread. I studied zoology, and for the past couple of years
             I&rsquo;ve fostered kittens on and off, giving them space and getting them used to people
-            so they&rsquo;re ready for a home. I&rsquo;d like to put the same data and automation
-            skills to work for shelters, rescues, and conservation groups.
+            so they&rsquo;re ready for a home.
           </p>
           <p>
             The common thread is not an industry or a stack. It&rsquo;s a habit: find the thing that
